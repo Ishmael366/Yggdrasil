@@ -14,8 +14,8 @@ jobs:
     steps:
       - name: Download and verify the approved release
         run: |
-          curl --fail --location --retry 3 https://github.com/Ishmael366/Yggdrasil/releases/download/preview-53/yggdrasil-release.zip --output release.zip
-          echo "fce0fbdab7108bcca67fd30f076e2c93a1ddbca9a80511d7f3d65090d3117dfc  release.zip" | sha256sum -c -
+          curl --fail --location --retry 3 https://github.com/Ishmael366/Yggdrasil/releases/download/preview-165/yggdrasil-preview-165.zip --output release.zip
+          echo "0388af3e19b6ca8b1dd160b5fbb727c217becc5f280467172273c0f789f0005c  release.zip" | sha256sum -c -
           mkdir site
           unzip -q release.zip -d site
           test -f site/index.html
